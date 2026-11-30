@@ -12,10 +12,11 @@ Tôi chọn Otter.ai vì AI là phần trung tâm của trải nghiệm: ghi âm
 
 | Thời điểm | Nước đi | Bối cảnh lúc đó | Vì sao là nước đi lớn | Link |
 |---|---|---|---|---|
-| 2018 | Otter xây dựng nền tảng AI voice notes | Nhận dạng giọng nói trở nên khả thi | Đặt nền móng cho ghi chú tự động | [Otter About](https://otter.ai/about) |
-| 2023 | Mở rộng AI Meeting Agent | Họp trực tuyến và transcript tăng mạnh | Gắn Otter vào quy trình họp | [AI Meeting Agent](https://otter.ai/ai-meeting-agent) |
-| 2023–2024 | Đẩy mạnh AI Chat và tóm tắt | Chatbot tổng quát phổ biến | Chuyển từ ghi lại sang hỏi và hiểu nội dung họp | [AI Chat](https://otter.ai/ai-chat) |
-| 2024–2025 | Nhấn mạnh workspace và đội nhóm | Cạnh tranh chuyển sang workflow doanh nghiệp | Mở rộng từ cá nhân sang nhóm/doanh nghiệp | [Pricing](https://otter.ai/pricing) |
+| 26/02/2018 | AISense ra mắt Otter, đưa “ambient voice intelligence” vào các cuộc trò chuyện hằng ngày | Sản phẩm bắt đầu từ voice notes và nhận dạng giọng nói, trước khi chuyển trọng tâm sang họp | Đây là mốc ra mắt sản phẩm, xác lập nền tảng AI cốt lõi của Otter | [Otter launch announcement](https://otter.ai/blog/aisense-announces-otter-brings-power-of-ambient-voice-intelligence-to-everyday-conversations) |
+| 21/01/2021 | Otter ra mắt Live Notes và Captions cho Google Meet | Làm việc/học tập từ xa khiến nhu cầu ghi chú và phụ đề trực tiếp tăng | Otter chuyển từ ứng dụng độc lập sang tích hợp vào nền tảng họp được dùng hằng ngày | [Google Meet Live Notes and Captions](https://otter.ai/blog/otter-ai-launches-live-notes-and-captions-for-100-million-daily-users-of-google-meet) |
+| 14/02/2023 | Otter ra mắt OtterPilot, trợ lý AI có thể tham gia cuộc họp và tự động tạo meeting summaries | Sau làn sóng ChatGPT, các công cụ họp bắt đầu cạnh tranh bằng transcript, summary và trợ lý AI | Otter chuyển từ “ghi âm/chuyển lời nói” sang tự động hóa toàn bộ việc ghi chú sau cuộc họp | [OtterPilot launch announcement](https://otter.ai/blog/otter-surpasses-1-billion-meetings-transcribed-and-launches-otterpilot-tm-the-smart-ai-meeting-assistant-to-eliminate-note-taking-and-automate-meeting-summaries) |
+| 21/06/2023 | Otter ra mắt Otter AI Chat cho các cuộc họp của đội nhóm | ChatGPT làm giao diện hỏi-đáp trên dữ liệu trở nên quen thuộc; doanh nghiệp cần hỏi nhanh trên nội dung họp | Otter mở rộng từ bản tóm tắt có sẵn sang hỏi đáp và cộng tác trên kiến thức cuộc họp | [Otter AI Chat launch announcement](https://otter.ai/blog/otter-ai-chat-more-intelligent-and-collaborative-than-chatgpt-for-your-everyday-team-meetings) |
+| 22/08/2024 | Otter thêm My Action Items để theo dõi các việc cần làm qua nhiều cuộc họp | Thị trường dần chuyển từ “ghi lại cuộc họp” sang biến nội dung thành hành động | Otter tiến sâu hơn vào workflow sau cuộc họp, tạo lớp giá trị ngoài transcript và summary | [My Action Items announcement](https://otter.ai/blog/streamline-workflows-with-my-action-items-otter-ai-can-now-keep-track-of-all-your-action-items-across-all-your-meetings) |
 
 ## §2 JTBD và bốn lực
 
