@@ -34,7 +34,7 @@ Tôi chọn Otter.ai vì AI là phần trung tâm của trải nghiệm: ghi âm
 
 **Review người dùng cụ thể từ G2:**
 
-- **Santhoshi K., Software Test Engineer, Mid-Market, 11/03/2026, 5/5:** Người dùng cho biết live captions và transcript giúp họ theo dõi cuộc họp với nhiều accent khác nhau, xem lại điểm quan trọng và không phải nghe lại toàn bộ recording. Đây là bằng chứng cho **lực kéo**: Otter giúp người dùng tập trung vào cuộc thảo luận nhưng vẫn có cách kiểm tra lại thông tin. Người dùng cũng nói transcription đôi lúc hiểu sai từ khi người nói nhanh, dùng thuật ngữ kỹ thuật hoặc có accent mạnh; meeting notes đôi khi thiếu ngữ cảnh, nên họ phải review trước khi tin cậy. Đây là bằng chứng cho **nỗi lo** về chất lượng.
+- **Santhoshi K., Software Test Engineer, Mid-Market, 03/11/2026, 5/5:** Người dùng cho biết live captions và transcript giúp họ theo dõi cuộc họp với nhiều accent khác nhau, xem lại điểm quan trọng và không phải nghe lại toàn bộ recording. Đây là bằng chứng cho **lực kéo**: Otter giúp người dùng tập trung vào cuộc thảo luận nhưng vẫn có cách kiểm tra lại thông tin. Người dùng cũng nói transcription đôi lúc hiểu sai từ khi người nói nhanh, dùng thuật ngữ kỹ thuật hoặc có accent mạnh; meeting notes đôi khi thiếu ngữ cảnh, nên họ phải review trước khi tin cậy. Đây là bằng chứng cho **nỗi lo** về chất lượng.
 
 - **Mark W., Founder, Staffing and Recruiting, Small Business, 01/11/2026, 4/5:** Người dùng nói transcription giúp họ hiện diện trong các cuộc họp dài thay vì vừa tham gia vừa ghi chép. Đây là bằng chứng cho **lực đẩy** khỏi cách làm cũ. Tuy nhiên, họ từng gặp việc Otter tự động tham gia mọi cuộc gọi theo cài đặt mặc định và phải tự tắt setting này. Đây là nỗi lo về quyền kiểm soát và sự phiền toái trong quy trình.
 
