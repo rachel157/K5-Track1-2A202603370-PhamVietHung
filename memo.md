@@ -1,0 +1,72 @@
+# AI Product Teardown: Otter.ai
+
+- Họ tên: Pham Viet Hung
+- Mã sinh viên: 2A202603370
+- Sản phẩm: Otter.ai
+
+## Vì sao chọn Otter.ai
+
+Tôi chọn Otter.ai vì AI là phần trung tâm của trải nghiệm: ghi âm, chuyển giọng nói thành văn bản, tóm tắt và hỏi đáp về cuộc họp. Sản phẩm cũng có các lớp ngoài model như tích hợp, quy trình sau cuộc họp, dữ liệu lịch sử và lòng tin.
+
+## §1 Timeline
+
+| Thời điểm | Nước đi | Bối cảnh lúc đó | Vì sao là nước đi lớn | Link |
+|---|---|---|---|---|
+| 2018 | Otter xây dựng nền tảng AI voice notes | Nhận dạng giọng nói trở nên khả thi | Đặt nền móng cho ghi chú tự động | [Otter About](https://otter.ai/about) |
+| 2023 | Mở rộng AI Meeting Agent | Họp trực tuyến và transcript tăng mạnh | Gắn Otter vào quy trình họp | [AI Meeting Agent](https://otter.ai/ai-meeting-agent) |
+| 2023–2024 | Đẩy mạnh AI Chat và tóm tắt | Chatbot tổng quát phổ biến | Chuyển từ ghi lại sang hỏi và hiểu nội dung họp | [AI Chat](https://otter.ai/ai-chat) |
+| 2024–2025 | Nhấn mạnh workspace và đội nhóm | Cạnh tranh chuyển sang workflow doanh nghiệp | Mở rộng từ cá nhân sang nhóm/doanh nghiệp | [Pricing](https://otter.ai/pricing) |
+
+## §2 JTBD và bốn lực
+
+**JTBD:** Khi tôi tham gia một cuộc họp có nhiều thông tin và việc cần làm, tôi muốn tự động có bản ghi, bản tóm tắt và các điểm hành động, để không phải vừa họp vừa ghi chép và có thể theo dõi việc sau cuộc họp.
+
+**Cách cũ:** Tự ghi trong Google Docs/Notion, nhờ một người ghi biên bản, ghi âm rồi nghe lại, hoặc tự gửi transcript cho chatbot để tóm tắt.
+
+| Lực | Phân tích | Link |
+|---|---|---|
+| Đẩy | Ghi chép thủ công làm mất tập trung; nghe lại tốn thời gian và dễ bỏ sót quyết định | [Use cases](https://otter.ai/use-cases) |
+| Kéo | Otter tự ghi, tạo transcript, tóm tắt và tìm kiếm | [Features](https://otter.ai/features) |
+| Thói quen | Người dùng đã quen với Zoom, Meet, Teams, Notion và Docs | [Integrations](https://otter.ai/integrations) |
+| Nỗi lo | AI nghe sai; nội dung họp nhạy cảm; lo quyền truy cập và lưu trữ | [Security](https://otter.ai/security) |
+
+**Lực mạnh nhất:** Lực kéo, vì Otter gộp nhiều việc thủ công vào một luồng.
+
+## §3 Wrapper hay moat
+
+| Lớp | Có? | Bằng chứng/nhận định | Nhãn |
+|---|---|---|---|
+| Model nền | Có, model cụ thể cần kiểm tra theo tài liệu kỹ thuật từng thời điểm | [Features](https://otter.ai/features) | Phụ thuộc model |
+| Giao diện và prompt | Transcript, speaker identification, summary, AI Chat | [AI Chat](https://otter.ai/ai-chat) | Chủ yếu bù model yếu |
+| Quy trình | Từ tham gia họp đến transcript, summary và chia sẻ | [AI Meeting Agent](https://otter.ai/ai-meeting-agent) | Bền vừa phải |
+| Tích hợp hằng ngày | Kết nối nền tảng họp và workflow | [Integrations](https://otter.ai/integrations) | Bền |
+| Dữ liệu riêng | Lịch sử transcript và nội dung workspace; mức độc quyền cần kiểm chứng | [Security](https://otter.ai/security) | Bền có điều kiện |
+| Đánh giá chất lượng | Có phản hồi/chỉnh sửa; chưa thấy bằng chứng công khai đủ mạnh về đội chuyên gia chấm | [Help Center](https://help.otter.ai/) | Bền yếu |
+| Kênh và lòng tin | Thương hiệu, tích hợp và cam kết bảo mật | [Security](https://otter.ai/security) | Bền có điều kiện |
+| Phụ thuộc model | Đổi model ảnh hưởng độ chính xác, tốc độ, giá và riêng tư | Phân tích của tôi | Rủi ro |
+
+### Model ngày mai
+
+- Transcript và summary có thể thành tính năng chuẩn của Zoom, Teams, Meet hoặc chatbot tổng quát: **giá trị loại một**.
+- Quy trình sau họp gắn với người tham gia, quyền xem, lịch và việc cần làm vẫn hữu ích: **giá trị loại hai**.
+- Tích hợp và dữ liệu lịch sử tạo giá trị ngoài model, nhưng nền tảng họp có thể sao chép.
+
+### Chép trong 6 tháng
+
+Đối thủ có thể chép giao diện transcript và summary nhanh. Để chép lớp bền, họ cần quyền tích hợp, dữ liệu lịch sử, phân quyền, bảo mật, quan hệ doanh nghiệp và thời gian hình thành thói quen. Zoom, Microsoft và Google có lợi thế vì sở hữu nơi cuộc họp diễn ra. Transcript có giá trị hơn khi ghép với người tham gia, workspace, quyền truy cập và bước hành động; tuy nhiên Otter chưa sở hữu toàn bộ hệ sinh thái.
+
+**Kết luận:** Lớp bọc của Otter.ai **vừa**, vì transcript và tóm tắt là phần model nền ngày càng có thể làm thay, còn quy trình sau họp, tích hợp và dữ liệu lịch sử tạo ra giá trị ngoài model nhưng vẫn có thể bị nền tảng họp lớn chép. Kết luận này sai nếu Zoom, Microsoft hoặc Google nối được transcript, tóm tắt, dữ liệu, quyền truy cập và việc cần làm thành một quy trình liền mạch đủ tốt.
+
+## §4 Dự đoán
+
+Trong 6–12 tháng tới, Otter sẽ ưu tiên gói đội nhóm/doanh nghiệp và tính năng biến nội dung họp thành hành động: tìm kiếm qua nhiều cuộc họp, phân công việc, kết nối CRM và quản trị dữ liệu tập trung. Dự đoán dựa trên lớp quy trình và tích hợp; nó cũng phù hợp với lực kéo là người dùng muốn biết sau cuộc họp ai phải làm gì.
+
+## §5 AI log
+
+| Việc | AI hay tôi? | Cách kiểm lại |
+|---|---|---|
+| Gợi ý sản phẩm, cấu trúc và truy vấn | AI hỗ trợ; tôi quyết định | Đối chiếu tiêu chí đề bài và mở link gốc |
+| Timeline | AI hỗ trợ | Kiểm tra ngày, nội dung và link; bổ sung nguồn nếu cần |
+| JTBD, bốn lực, nhãn bền/bù model | Tôi phán đoán | Dùng câu hỏi model ngày mai và chép trong 6 tháng |
+| Kết luận và dự đoán | Tôi viết | Kiểm tra có lý do, lớp liên quan và vế sai nếu |
+| Kiểm tra repo/link | Tôi tự làm | Mở link trước khi nộp |
