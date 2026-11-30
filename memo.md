@@ -51,7 +51,7 @@ Nguồn: [G2 Reviews](https://www.g2.com/products/otter-ai/reviews). Hai review 
 | Quy trình | Từ tham gia họp đến transcript, summary và chia sẻ | [AI Meeting Agent](https://otter.ai/ai-meeting-agent) | Bền vừa phải |
 | Tích hợp hằng ngày | Kết nối nền tảng họp và workflow | [Integrations](https://otter.ai/integrations) | Bền |
 | Dữ liệu riêng | Lịch sử transcript và nội dung workspace; mức độc quyền cần kiểm chứng | [Security](https://otter.ai/security) | Bền có điều kiện |
-| Đánh giá chất lượng | Hai review G2 cụ thể cho thấy transcript hữu ích nhưng vẫn có thể sai với tốc độ nói nhanh, accent và thuật ngữ; meeting notes đôi khi thiếu ngữ cảnh. Chưa thấy bằng chứng công khai đủ mạnh về đội chuyên gia chấm. | [G2 Reviews](https://www.g2.com/products/otter-ai/reviews) | Bền yếu | **Bằng chứng định tính; không suy rộng thành tỷ lệ lỗi.** |
+| Đánh giá chất lượng | Hai review G2 cụ thể cho thấy transcript hữu ích nhưng vẫn có thể sai với tốc độ nói nhanh, accent và thuật ngữ; meeting notes đôi khi thiếu ngữ cảnh. Chưa thấy bằng chứng công khai đủ mạnh về đội chuyên gia chấm. Bằng chứng là định tính, không suy rộng thành tỷ lệ lỗi. | [G2 Reviews](https://www.g2.com/products/otter-ai/reviews) | Bền yếu |
 | Kênh và lòng tin | Thương hiệu, tích hợp và cam kết bảo mật | [Security](https://otter.ai/security) | Bền có điều kiện |
 | Phụ thuộc model | Đổi model ảnh hưởng độ chính xác, tốc độ, giá và riêng tư | Phân tích của tôi | Rủi ro |
 
