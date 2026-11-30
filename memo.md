@@ -38,7 +38,7 @@ Tôi chọn Otter.ai vì AI là phần trung tâm của trải nghiệm: ghi âm
 
 - **Mark W., Founder, Staffing and Recruiting, Small Business, 01/11/2026, 4/5:** Người dùng nói transcription giúp họ hiện diện trong các cuộc họp dài thay vì vừa tham gia vừa ghi chép. Đây là bằng chứng cho **lực đẩy** khỏi cách làm cũ. Tuy nhiên, họ từng gặp việc Otter tự động tham gia mọi cuộc gọi theo cài đặt mặc định và phải tự tắt setting này. Đây là nỗi lo về quyền kiểm soát và sự phiền toái trong quy trình.
 
-Nguồn: [G2 Reviews](https://www.g2.com/products/otter-ai/reviews). Hai review trên được tôi ghi lại từ trang G2 và dùng như bằng chứng định tính, không suy rộng thành kết luận về mọi người dùng. Capterra vẫn là nguồn tham khảo bổ sung; công cụ tự động nhận HTTP 403 khi truy cập trang này.
+Nguồn: [G2 Reviews](https://www.g2.com/products/otter-ai/reviews). Hai review trên được tôi ghi lại từ trang G2 và dùng như bằng chứng định tính, không suy rộng thành kết luận về mọi người dùng. Tôi không sử dụng Capterra làm nguồn vì trang reviews không truy cập được.
 
 **Lực mạnh nhất:** Lực kéo, vì Otter gộp nhiều việc thủ công vào một luồng.
 
@@ -79,4 +79,4 @@ Trong 6–12 tháng tới, Otter sẽ ưu tiên gói đội nhóm/doanh nghiệp
 | Timeline | AI hỗ trợ | Kiểm tra ngày, nội dung và link; bổ sung nguồn nếu cần |
 | JTBD, bốn lực, nhãn bền/bù model | Tôi phán đoán | Dùng câu hỏi model ngày mai và chép trong 6 tháng |
 | Kết luận và dự đoán | Tôi viết | Kiểm tra có lý do, lớp liên quan và vế sai nếu |
-| Kiểm tra repo/link | Tôi tự làm | Dùng `curl -L` cho nguồn công khai; G2/Capterra/Help Center bị chặn tự động nên phải mở thủ công trước khi nộp |
+| Kiểm tra repo/link | Tôi tự làm | Dùng `curl -L` cho nguồn công khai; G2 và một số trang hỗ trợ bị chặn tự động. Capterra không được sử dụng vì trang reviews không truy cập được |
