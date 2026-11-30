@@ -27,12 +27,18 @@ Tôi chọn Otter.ai vì AI là phần trung tâm của trải nghiệm: ghi âm
 
 | Lực | Phân tích | Link |
 |---|---|---|
-| Đẩy | Ghi chép thủ công làm mất tập trung; nghe lại tốn thời gian và dễ bỏ sót quyết định. Đây là suy luận từ công việc mà Otter tự động hóa. | [Use cases](https://otter.ai/use-cases) |
-| Kéo | Otter tự ghi, tạo transcript, tóm tắt và tìm kiếm; review người dùng trên G2 cũng ghi nhận transcript có thể tìm kiếm, summary và tích hợp là điểm hữu ích. | [Otter Features](https://otter.ai/features), [G2 Reviews](https://www.g2.com/products/otter-ai/reviews) |
+| Đẩy | Ghi chép thủ công làm mất tập trung; nghe lại tốn thời gian và dễ bỏ sót quyết định. Mark W. nói Otter giúp họ tập trung vào cuộc họp thay vì vừa tham gia vừa ghi chép. | [Use cases](https://otter.ai/use-cases), [G2 Reviews](https://www.g2.com/products/otter-ai/reviews) |
+| Kéo | Otter cung cấp live captions, transcript, tóm tắt và AI Chat. Santhoshi K. cho biết các tính năng này giúp theo dõi accent khác nhau, xem lại điểm quan trọng và không phải nghe lại toàn bộ recording. | [Features](https://otter.ai/features), [G2 Reviews](https://www.g2.com/products/otter-ai/reviews) |
 | Thói quen | Người dùng đã quen với Zoom, Meet, Teams, Notion và Docs nên có thể ngại thêm công cụ mới. | [Integrations](https://otter.ai/integrations) |
-| Nỗi lo | Review G2/Capterra được tổng hợp cho thấy người dùng phản ánh độ chính xác thay đổi theo accent, tạp âm, người nói chồng lấn và thuật ngữ; vì vậy transcript quan trọng cần được kiểm lại. | [G2 Reviews](https://www.g2.com/products/otter-ai/reviews), [Capterra Reviews](https://www.capterra.com/p/175998/Otter-ai/reviews/) |
+| Nỗi lo | Santhoshi K. nói transcription đôi lúc hiểu sai từ khi người nói nhanh, dùng thuật ngữ kỹ thuật hoặc có accent mạnh; meeting notes đôi khi thiếu ngữ cảnh. Mark W. từng gặp việc Otter tự động tham gia các cuộc gọi theo setting mặc định. | [G2 Reviews](https://www.g2.com/products/otter-ai/reviews) |
 
-**Ghi chú về review:** G2 và Capterra chặn một số truy cập tự động trong môi trường kiểm tra này. Tôi chỉ dùng chúng như nguồn review cần mở lại thủ công; không coi các chủ đề review là bằng chứng định lượng hoặc khẳng định mọi người dùng đều gặp lỗi.
+**Review người dùng cụ thể từ G2:**
+
+- **Santhoshi K., Software Test Engineer, Mid-Market, 11/03/2026, 5/5:** Người dùng cho biết live captions và transcript giúp họ theo dõi cuộc họp với nhiều accent khác nhau, xem lại điểm quan trọng và không phải nghe lại toàn bộ recording. Đây là bằng chứng cho **lực kéo**: Otter giúp người dùng tập trung vào cuộc thảo luận nhưng vẫn có cách kiểm tra lại thông tin. Người dùng cũng nói transcription đôi lúc hiểu sai từ khi người nói nhanh, dùng thuật ngữ kỹ thuật hoặc có accent mạnh; meeting notes đôi khi thiếu ngữ cảnh, nên họ phải review trước khi tin cậy. Đây là bằng chứng cho **nỗi lo** về chất lượng.
+
+- **Mark W., Founder, Staffing and Recruiting, Small Business, 01/11/2026, 4/5:** Người dùng nói transcription giúp họ hiện diện trong các cuộc họp dài thay vì vừa tham gia vừa ghi chép. Đây là bằng chứng cho **lực đẩy** khỏi cách làm cũ. Tuy nhiên, họ từng gặp việc Otter tự động tham gia mọi cuộc gọi theo cài đặt mặc định và phải tự tắt setting này. Đây là nỗi lo về quyền kiểm soát và sự phiền toái trong quy trình.
+
+Nguồn: [G2 Reviews](https://www.g2.com/products/otter-ai/reviews). Hai review trên được tôi ghi lại từ trang G2 và dùng như bằng chứng định tính, không suy rộng thành kết luận về mọi người dùng. Capterra vẫn là nguồn tham khảo bổ sung; công cụ tự động nhận HTTP 403 khi truy cập trang này.
 
 **Lực mạnh nhất:** Lực kéo, vì Otter gộp nhiều việc thủ công vào một luồng.
 
@@ -45,7 +51,7 @@ Tôi chọn Otter.ai vì AI là phần trung tâm của trải nghiệm: ghi âm
 | Quy trình | Từ tham gia họp đến transcript, summary và chia sẻ | [AI Meeting Agent](https://otter.ai/ai-meeting-agent) | Bền vừa phải |
 | Tích hợp hằng ngày | Kết nối nền tảng họp và workflow | [Integrations](https://otter.ai/integrations) | Bền |
 | Dữ liệu riêng | Lịch sử transcript và nội dung workspace; mức độc quyền cần kiểm chứng | [Security](https://otter.ai/security) | Bền có điều kiện |
-| Đánh giá chất lượng | Review người dùng cho thấy chất lượng transcript phụ thuộc accent, tạp âm, chồng lấn và thuật ngữ; chưa thấy bằng chứng công khai đủ mạnh về đội chuyên gia chấm. G2/Capterra cần mở thủ công vì công cụ tự động nhận 403. | [G2 Reviews](https://www.g2.com/products/otter-ai/reviews), [Capterra Reviews](https://www.capterra.com/p/175998/Otter-ai/reviews/) | Bền yếu |
+| Đánh giá chất lượng | Hai review G2 cụ thể cho thấy transcript hữu ích nhưng vẫn có thể sai với tốc độ nói nhanh, accent và thuật ngữ; meeting notes đôi khi thiếu ngữ cảnh. Chưa thấy bằng chứng công khai đủ mạnh về đội chuyên gia chấm. | [G2 Reviews](https://www.g2.com/products/otter-ai/reviews) | Bền yếu | **Bằng chứng định tính; không suy rộng thành tỷ lệ lỗi.** |
 | Kênh và lòng tin | Thương hiệu, tích hợp và cam kết bảo mật | [Security](https://otter.ai/security) | Bền có điều kiện |
 | Phụ thuộc model | Đổi model ảnh hưởng độ chính xác, tốc độ, giá và riêng tư | Phân tích của tôi | Rủi ro |
 
