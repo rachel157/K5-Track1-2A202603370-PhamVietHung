@@ -3,6 +3,7 @@
 - Họ tên: Pham Viet Hung
 - Mã sinh viên: 2A202603370
 - Sản phẩm: Otter.ai
+- Ngày nộp: 30/11/2026
 
 ## Vì sao chọn Otter.ai
 
@@ -26,10 +27,12 @@ Tôi chọn Otter.ai vì AI là phần trung tâm của trải nghiệm: ghi âm
 
 | Lực | Phân tích | Link |
 |---|---|---|
-| Đẩy | Ghi chép thủ công làm mất tập trung; nghe lại tốn thời gian và dễ bỏ sót quyết định | [Use cases](https://otter.ai/use-cases) |
-| Kéo | Otter tự ghi, tạo transcript, tóm tắt và tìm kiếm | [Features](https://otter.ai/features) |
-| Thói quen | Người dùng đã quen với Zoom, Meet, Teams, Notion và Docs | [Integrations](https://otter.ai/integrations) |
-| Nỗi lo | AI nghe sai; nội dung họp nhạy cảm; lo quyền truy cập và lưu trữ | [Security](https://otter.ai/security) |
+| Đẩy | Ghi chép thủ công làm mất tập trung; nghe lại tốn thời gian và dễ bỏ sót quyết định. Đây là suy luận từ công việc mà Otter tự động hóa. | [Use cases](https://otter.ai/use-cases) |
+| Kéo | Otter tự ghi, tạo transcript, tóm tắt và tìm kiếm; review người dùng trên G2 cũng ghi nhận transcript có thể tìm kiếm, summary và tích hợp là điểm hữu ích. | [Otter Features](https://otter.ai/features), [G2 Reviews](https://www.g2.com/products/otter-ai/reviews) |
+| Thói quen | Người dùng đã quen với Zoom, Meet, Teams, Notion và Docs nên có thể ngại thêm công cụ mới. | [Integrations](https://otter.ai/integrations) |
+| Nỗi lo | Review G2/Capterra được tổng hợp cho thấy người dùng phản ánh độ chính xác thay đổi theo accent, tạp âm, người nói chồng lấn và thuật ngữ; vì vậy transcript quan trọng cần được kiểm lại. | [G2 Reviews](https://www.g2.com/products/otter-ai/reviews), [Capterra Reviews](https://www.capterra.com/p/175998/Otter-ai/reviews/) |
+
+**Ghi chú về review:** G2 và Capterra chặn một số truy cập tự động trong môi trường kiểm tra này. Tôi chỉ dùng chúng như nguồn review cần mở lại thủ công; không coi các chủ đề review là bằng chứng định lượng hoặc khẳng định mọi người dùng đều gặp lỗi.
 
 **Lực mạnh nhất:** Lực kéo, vì Otter gộp nhiều việc thủ công vào một luồng.
 
@@ -37,12 +40,12 @@ Tôi chọn Otter.ai vì AI là phần trung tâm của trải nghiệm: ghi âm
 
 | Lớp | Có? | Bằng chứng/nhận định | Nhãn |
 |---|---|---|---|
-| Model nền | Có, model cụ thể cần kiểm tra theo tài liệu kỹ thuật từng thời điểm | [Features](https://otter.ai/features) | Phụ thuộc model |
+| Model nền | Otter công khai năng lực sản phẩm (speech-to-text, speaker identification, summary, AI Chat) nhưng trong các nguồn công khai tôi đã kiểm tra chưa xác nhận provider/model nền cụ thể. Vì vậy không thể kết luận Otter dùng provider nào. | [Features](https://otter.ai/features) | Phụ thuộc model |
 | Giao diện và prompt | Transcript, speaker identification, summary, AI Chat | [AI Chat](https://otter.ai/ai-chat) | Chủ yếu bù model yếu |
 | Quy trình | Từ tham gia họp đến transcript, summary và chia sẻ | [AI Meeting Agent](https://otter.ai/ai-meeting-agent) | Bền vừa phải |
 | Tích hợp hằng ngày | Kết nối nền tảng họp và workflow | [Integrations](https://otter.ai/integrations) | Bền |
 | Dữ liệu riêng | Lịch sử transcript và nội dung workspace; mức độc quyền cần kiểm chứng | [Security](https://otter.ai/security) | Bền có điều kiện |
-| Đánh giá chất lượng | Có phản hồi/chỉnh sửa; chưa thấy bằng chứng công khai đủ mạnh về đội chuyên gia chấm | [Help Center](https://help.otter.ai/) | Bền yếu |
+| Đánh giá chất lượng | Review người dùng cho thấy chất lượng transcript phụ thuộc accent, tạp âm, chồng lấn và thuật ngữ; chưa thấy bằng chứng công khai đủ mạnh về đội chuyên gia chấm. G2/Capterra cần mở thủ công vì công cụ tự động nhận 403. | [G2 Reviews](https://www.g2.com/products/otter-ai/reviews), [Capterra Reviews](https://www.capterra.com/p/175998/Otter-ai/reviews/) | Bền yếu |
 | Kênh và lòng tin | Thương hiệu, tích hợp và cam kết bảo mật | [Security](https://otter.ai/security) | Bền có điều kiện |
 | Phụ thuộc model | Đổi model ảnh hưởng độ chính xác, tốc độ, giá và riêng tư | Phân tích của tôi | Rủi ro |
 
@@ -70,4 +73,4 @@ Trong 6–12 tháng tới, Otter sẽ ưu tiên gói đội nhóm/doanh nghiệp
 | Timeline | AI hỗ trợ | Kiểm tra ngày, nội dung và link; bổ sung nguồn nếu cần |
 | JTBD, bốn lực, nhãn bền/bù model | Tôi phán đoán | Dùng câu hỏi model ngày mai và chép trong 6 tháng |
 | Kết luận và dự đoán | Tôi viết | Kiểm tra có lý do, lớp liên quan và vế sai nếu |
-| Kiểm tra repo/link | Tôi tự làm | Mở link trước khi nộp |
+| Kiểm tra repo/link | Tôi tự làm | Dùng `curl -L` cho nguồn công khai; G2/Capterra/Help Center bị chặn tự động nên phải mở thủ công trước khi nộp |
